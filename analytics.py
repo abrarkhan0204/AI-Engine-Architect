@@ -7,11 +7,15 @@ constructs a data-driven prompt, and streams Groq Cloud AI responses to stdout
 for consumption by the PHP SSE bridge.
 """
 
+import os
 import sys
 import json
 import requests
 from datetime import datetime, timedelta
 from collections import defaultdict
+from dotenv import load_dotenv
+
+load_dotenv()
 
 try:
     import mysql.connector
@@ -32,7 +36,7 @@ DB_CONFIG = {
 }
 
 # ── Groq Cloud API ──────────────────────────────────────────────
-GROQ_API_KEY   = "YOUR_GROQ_API_KEY_HERE"   # <-- Paste your Groq API key here
+GROQ_API_KEY   = os.getenv("GROQ_API_KEY", "")
 GROQ_API_URL   = "https://api.groq.com/openai/v1/chat/completions"
 GROQ_MODEL     = "llama-3.3-70b-versatile"  # Alternative: "mixtral-8x7b-32768"
 # ───────────────────────────────────────────────────────────────
@@ -351,10 +355,10 @@ def stream_groq_response(messages):
     token-by-token to stdout for the PHP SSE bridge to consume.
     """
 
-    if GROQ_API_KEY == "YOUR_GROQ_API_KEY_HERE" or not GROQ_API_KEY.strip():
+    if not GROQ_API_KEY or not GROQ_API_KEY.strip():
         print(
             "\n[ERROR] Groq API key is not configured. "
-            "Open analytics.py and set GROQ_API_KEY to your actual key."
+            "Please set GROQ_API_KEY in the .env file."
         )
         return
 
