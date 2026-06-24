@@ -1,0 +1,63 @@
+date,product_name,category,quantity_sold,unit_price,total_revenue,customer_id,store_location,payment_method,customer_gender
+2026-06-01,Organic Green Tea,Beverages,15,8.50,127.50,CUST-1001,Downtown,Credit Card,Female
+2026-06-01,Running Shoes X1,Footwear,2,89.99,179.98,CUST-1002,Uptown,PayPal,Male
+2026-06-02,Protein Bar Pack,Health Foods,10,24.99,249.90,CUST-1003,Suburbs,Credit Card,Male
+2026-06-02,Yoga Mat Pro,Fitness,4,45.00,180.00,CUST-1004,Downtown,Apple Pay,Female
+2026-06-03,Vitamin D3 Supplement,Health Foods,8,14.99,119.92,CUST-1005,Uptown,Credit Card,Female
+2026-06-03,Organic Green Tea,Beverages,20,8.50,170.00,CUST-1006,Suburbs,Debit Card,Unknown
+2026-06-04,Smart Water Bottle,Accessories,5,35.00,175.00,CUST-1007,Downtown,Credit Card,Male
+2026-06-04,Wireless Earbuds,Electronics,3,120.00,360.00,CUST-1008,Uptown,Credit Card,Female
+2026-06-05,Running Shoes X1,Footwear,1,89.99,89.99,CUST-1009,Downtown,PayPal,Male
+2026-06-05,Protein Bar Pack,Health Foods,12,24.99,299.88,CUST-1001,Downtown,Credit Card,Female
+2026-06-06,Vitamin D3 Supplement,Health Foods,6,14.99,89.94,CUST-1010,Suburbs,Apple Pay,Female
+2026-06-06,Yoga Mat Pro,Fitness,2,45.00,90.00,CUST-1011,Uptown,Credit Card,Male
+2026-06-07,Kettlebell 15kg,Fitness,4,65.00,260.00,CUST-1012,Downtown,Debit Card,Male
+2026-06-07,Smart Water Bottle,Accessories,3,35.00,105.00,CUST-1013,Suburbs,Credit Card,Female
+2026-06-08,Organic Green Tea,Beverages,18,8.50,153.00,CUST-1014,Uptown,Credit Card,Female
+2026-06-08,Wireless Earbuds,Electronics,2,120.00,240.00,CUST-1015,Downtown,PayPal,Male
+2026-06-09,Running Shoes X1,Footwear,3,89.99,269.97,CUST-1016,Suburbs,Credit Card,Male
+2026-06-09,Protein Bar Pack,Health Foods,15,24.99,374.85,CUST-1002,Uptown,PayPal,Male
+2026-06-10,Yoga Mat Pro,Fitness,5,45.00,225.00,CUST-1017,Downtown,Credit Card,Female
+2026-06-10,Vitamin D3 Supplement,Health Foods,10,14.99,149.90,CUST-1018,Uptown,Apple Pay,Female
+2026-06-11,Kettlebell 15kg,Fitness,2,65.00,130.00,CUST-1019,Suburbs,Credit Card,Male
+2026-06-11,Smart Water Bottle,Accessories,7,35.00,245.00,CUST-1020,Downtown,Debit Card,Unknown
+2026-06-12,Organic Green Tea,Beverages,25,8.50,212.50,CUST-1021,Uptown,Credit Card,Female
+2026-06-12,Wireless Earbuds,Electronics,1,120.00,120.00,CUST-1022,Downtown,Credit Card,Female
+2026-06-13,Running Shoes X1,Footwear,4,89.99,359.96,CUST-1023,Suburbs,PayPal,Male
+2026-06-13,Protein Bar Pack,Health Foods,20,24.99,499.80,CUST-1003,Suburbs,Credit Card,Male
+2026-06-14,Yoga Mat Pro,Fitness,3,45.00,135.00,CUST-1024,Downtown,Credit Card,Female
+2026-06-14,Vitamin D3 Supplement,Health Foods,12,14.99,179.88,CUST-1025,Uptown,Apple Pay,Male
+2026-06-15,Kettlebell 15kg,Fitness,3,65.00,195.00,CUST-1026,Suburbs,Credit Card,Male
+2026-06-15,Smart Water Bottle,Accessories,6,35.00,210.00,CUST-1027,Downtown,Credit Card,Female
+2026-06-16,Organic Green Tea,Beverages,22,8.50,187.00,CUST-1028,Uptown,Debit Card,Female
+2026-06-16,Wireless Earbuds,Electronics,4,120.00,480.00,CUST-1029,Suburbs,Credit Card,Male
+2026-06-17,Running Shoes X1,Footwear,2,89.99,179.98,CUST-1030,Downtown,PayPal,Female
+2026-06-17,Protein Bar Pack,Health Foods,18,24.99,449.82,CUST-1031,Uptown,Credit Card,Male
+2026-06-18,Yoga Mat Pro,Fitness,6,45.00,270.00,CUST-1032,Suburbs,Credit Card,Female
+2026-06-18,Vitamin D3 Supplement,Health Foods,14,14.99,209.86,CUST-1033,Downtown,Apple Pay,Male
+2026-06-19,Kettlebell 15kg,Fitness,1,65.00,65.00,CUST-1034,Uptown,Credit Card,Female
+2026-06-19,Smart Water Bottle,Accessories,8,35.00,280.00,CUST-1035,Suburbs,Debit Card,Male
+2026-06-20,Organic Green Tea,Beverages,30,8.50,255.00,CUST-1036,Downtown,Credit Card,Female
+2026-06-20,Wireless Earbuds,Electronics,2,120.00,240.00,CUST-1037,Uptown,Credit Card,Male
+2026-06-21,Running Shoes X1,Footwear,5,89.99,449.95,CUST-1038,Suburbs,PayPal,Female
+2026-06-21,Protein Bar Pack,Health Foods,25,24.99,624.75,CUST-1004,Downtown,Apple Pay,Female
+2026-06-22,Yoga Mat Pro,Fitness,4,45.00,180.00,CUST-1039,Uptown,Credit Card,Male
+2026-06-22,Vitamin D3 Supplement,Health Foods,15,14.99,224.85,CUST-1040,Suburbs,Credit Card,Female
+2026-06-23,Kettlebell 15kg,Fitness,5,65.00,325.00,CUST-1041,Downtown,Apple Pay,Male
+2026-06-23,Smart Water Bottle,Accessories,10,35.00,350.00,CUST-1042,Uptown,Credit Card,Female
+2026-06-24,Organic Green Tea,Beverages,28,8.50,238.00,CUST-1043,Suburbs,Debit Card,Female
+2026-06-24,Wireless Earbuds,Electronics,3,120.00,360.00,CUST-1044,Downtown,PayPal,Male
+2026-06-25,Running Shoes X1,Footwear,1,89.99,89.99,CUST-1045,Uptown,Credit Card,Female
+2026-06-25,Protein Bar Pack,Health Foods,12,24.99,299.88,CUST-1046,Suburbs,Credit Card,Male
+2026-06-26,Yoga Mat Pro,Fitness,7,45.00,315.00,CUST-1047,Downtown,Apple Pay,Female
+2026-06-26,Vitamin D3 Supplement,Health Foods,20,14.99,299.80,CUST-1048,Uptown,Credit Card,Male
+2026-06-27,Kettlebell 15kg,Fitness,2,65.00,130.00,CUST-1049,Suburbs,Debit Card,Female
+2026-06-27,Smart Water Bottle,Accessories,5,35.00,175.00,CUST-1050,Downtown,Credit Card,Male
+2026-06-28,Organic Green Tea,Beverages,15,8.50,127.50,CUST-1051,Uptown,Credit Card,Female
+2026-06-28,Wireless Earbuds,Electronics,1,120.00,120.00,CUST-1052,Suburbs,PayPal,Male
+2026-06-29,Running Shoes X1,Footwear,3,89.99,269.97,CUST-1053,Downtown,Credit Card,Female
+2026-06-29,Protein Bar Pack,Health Foods,14,24.99,349.86,CUST-1054,Uptown,Credit Card,Male
+2026-06-30,Yoga Mat Pro,Fitness,2,45.00,90.00,CUST-1055,Suburbs,Apple Pay,Female
+2026-06-30,Vitamin D3 Supplement,Health Foods,18,14.99,269.82,CUST-1056,Downtown,Credit Card,Male
+2026-06-30,Kettlebell 15kg,Fitness,4,65.00,260.00,CUST-1057,Uptown,Debit Card,Female
+2026-06-30,Smart Water Bottle,Accessories,9,35.00,315.00,CUST-1058,Suburbs,Credit Card,Male

@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="AI-Powered Edge-Analytics Market Intelligence Platform for local retail business intelligence, sales analytics, and revenue forecasting.">
+    <title>Market Intelligence Platform — AI Edge Analytics</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Chart.js CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.4/dist/chart.umd.min.js"></script>
+
+    <!-- Custom Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- TOP NAVIGATION BAR -->
+    <nav class="top-nav">
+        <div class="nav-brand">
+            <div class="nav-brand-icon">⚡</div>
+            <div>
+                <h1>Market Intelligence</h1>
+                <span>Edge-Analytics Platform</span>
+            </div>
+        </div>
+        <div class="nav-status">
+            <div class="status-indicator">
+                <span class="status-dot" id="dbStatusDot"></span>
+                <span id="dbStatusText">Database Connected</span>
+            </div>
+            <div class="status-indicator">
+                <span class="status-dot" id="aiStatusDot"></span>
+                <span id="aiStatusText">AI Engine Ready</span>
+            </div>
+        </div>
+    </nav>
+
+    <div class="layout-wrapper">
+        
+        <!-- HISTORY SIDEBAR -->
+        <aside class="history-sidebar" id="historySidebar">
+            <div class="sidebar-header">
+                <h3>AI Analysis History</h3>
+            </div>
+            <ul class="history-list" id="historyList">
+                <!-- History items injected via JS -->
+            </ul>
+        </aside>
+
+        <!-- MAIN DASHBOARD CONTAINER -->
+        <main class="dashboard-container">
+
+            <!-- KPI Summary Strip -->
+            <section class="kpi-strip" id="kpiStrip">
+                <div class="kpi-card">
+                    <div class="kpi-icon">💰</div>
+                    <div class="kpi-data">
+                        <h3 id="kpiRevenue">$0.00</h3>
+                        <p>Total Revenue</p>
+                    </div>
+                </div>
+                <div class="kpi-card">
+                    <div class="kpi-icon">📦</div>
+                    <div class="kpi-data">
+                        <h3 id="kpiUnits">0</h3>
+                        <p>Units Sold</p>
+                    </div>
+                </div>
+                <div class="kpi-card">
+                    <div class="kpi-icon">👥</div>
+                    <div class="kpi-data">
+                        <h3 id="kpiCustomers">0</h3>
+                        <p>Unique Customers</p>
+                    </div>
+                </div>
+                <div class="kpi-card">
+                    <div class="kpi-icon">🏷️</div>
+                    <div class="kpi-data">
+                        <h3 id="kpiProducts">0</h3>
+                        <p>Product Lines</p>
+                    </div>
+                </div>
+            </section>
+
+            <div class="dashboard-grid">
+
+                <!-- Data Ingestion -->
+                <section class="card" id="uploadSection">
+                    <div class="card-header">
+                        <div class="card-title">
+                            <span class="card-title-icon">📂</span>
+                            Data Ingestion
+                        </div>
+                        <span class="card-badge">CSV Import</span>
+                    </div>
+
+                    <div class="upload-zone" id="uploadZone">
+                        <div class="upload-zone-content">
+                            <div class="upload-icon">📄</div>
+                            <h3>Drop your CSV file here</h3>
+                            <p>or click to browse — accepts .csv files only</p>
+                            <button type="button" class="upload-btn" id="uploadBrowseBtn">
+                                ⬆ Select CSV File
+                            </button>
+                            <input type="file" id="csvFileInput" accept=".csv">
+                        </div>
+
+                        <!-- Progress bar -->
+                        <div class="progress-container" id="uploadProgress">
+                            <div class="progress-bar-track">
+                                <div class="progress-bar-fill" id="progressBarFill"></div>
+                            </div>
+                            <div class="progress-text" id="progressText">Uploading...</div>
+                        </div>
+
+                        <!-- Result message -->
+                        <div class="upload-result" id="uploadResult"></div>
+                    </div>
+                </section>
+
+                <!-- Interactive Filters -->
+                <section class="card filters-section">
+                    <div class="filters-bar">
+                        <div class="filter-group">
+                            <label for="filterStore">Store Location:</label>
+                            <select id="filterStore">
+                                <option value="all">All Locations</option>
+                                <option value="Downtown">Downtown</option>
+                                <option value="Uptown">Uptown</option>
+                                <option value="Suburbs">Suburbs</option>
+                            </select>
+                        </div>
+                        <div class="filter-group">
+                            <label for="filterCategory">Category:</label>
+                            <select id="filterCategory">
+                                <option value="all">All Categories</option>
+                                <option value="Beverages">Beverages</option>
+                                <option value="Health Foods">Health Foods</option>
+                                <option value="Fitness">Fitness</option>
+                                <option value="Accessories">Accessories</option>
+                                <option value="Electronics">Electronics</option>
+                                <option value="Footwear">Footwear</option>
+                            </select>
+                        </div>
+                        <div class="filter-group">
+                            <label for="filterStartDate">From:</label>
+                            <input type="date" id="filterStartDate">
+                        </div>
+                        <div class="filter-group">
+                            <label for="filterEndDate">To:</label>
+                            <input type="date" id="filterEndDate">
+                        </div>
+                        <button type="button" id="applyFiltersBtn" class="filter-btn">Apply Filters</button>
+                    </div>
+                </section>
+
+                <!-- Data Visualization Panel (2-Column) -->
+                <section class="charts-row">
+                    <!-- Left: Bar Chart — Top Products -->
+                    <div class="card">
+                        <div class="card-header">
+                            <div class="card-title">
+                                <span class="card-title-icon">📊</span>
+                                Top-Selling Products
+                            </div>
+                            <span class="card-badge">Bar Chart</span>
+                        </div>
+                        <div class="chart-wrapper" id="barChartWrapper">
+                            <div class="chart-empty" id="barChartEmpty">
+                                <span class="chart-empty-icon">📊</span>
+                                <span>Upload data to visualize top products</span>
+                            </div>
+                            <canvas id="barChart"></canvas>
+                        </div>
+                    </div>
+
+                    <!-- Right: Line Chart — Monthly Revenue -->
+                    <div class="card">
+                        <div class="card-header">
+                            <div class="card-title">
+                                <span class="card-title-icon">📈</span>
+                                Monthly Revenue Trends
+                            </div>
+                            <span class="card-badge">Line Chart</span>
+                        </div>
+                        <div class="chart-wrapper" id="lineChartWrapper">
+                            <div class="chart-empty" id="lineChartEmpty">
+                                <span class="chart-empty-icon">📈</span>
+                                <span>Upload data to visualize revenue trends</span>
+                            </div>
+                            <canvas id="lineChart"></canvas>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- AI Insights Hub -->
+                <section class="card ai-hub" id="aiHubSection">
+                    <div class="card-header ai-hub-header">
+                        <div class="card-title">
+                            <span class="card-title-icon">🧠</span>
+                            AI Insights Hub
+                        </div>
+                        <div class="ai-hub-actions">
+                            <button type="button" class="export-pdf-btn" id="exportPdfBtn" style="display:none;">
+                                📄 Export PDF
+                            </button>
+                            <button type="button" class="ai-trigger-btn" id="aiTriggerBtn">
+                                🚀 Generate AI Analysis
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Spinner -->
+                    <div class="spinner-container" id="aiSpinner">
+                        <div class="spinner"></div>
+                        <span class="spinner-text">AI engine is analyzing your data...</span>
+                    </div>
+
+                    <!-- AI Output -->
+                    <div class="ai-output" id="aiOutput">
+                        <div class="placeholder-text">
+                            <span class="placeholder-icon">🤖</span>
+                            <span>Click <strong>"Generate AI Analysis"</strong> to receive stock optimization<br>recommendations, retention strategies, and revenue forecasts.</span>
+                        </div>
+                    </div>
+                </section>
+
+            </div>
+
+            <footer class="dashboard-footer">
+                Market Intelligence Platform &mdash; Local AI Edge-Analytics Engine
+            </footer>
+
+        </main>
+    </div>
+
+    <!-- Frontend Logic -->
+    <script src="app.js"></script>
+</body>
+</html>
